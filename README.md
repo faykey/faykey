@@ -1,60 +1,25 @@
-<div align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" height="150" />
-  <h1>Hey, I'm Faykey 👋</h1>
-  <p><i>Web3 Developer | Smart Contract Enthusiast | CSS Lover</i></p>
-  
-  <p>
-    <a href="https://twitter.com/init_faykey">
-      <img src="https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white&style=for-the-badge" />
-    </a>
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=faykey.faykey" />
-  </p>
-</div>
+### Hey, I'm Faykey
+
+Software Engineer focused on **full-stack web applications, AI workflow automation, and backend systems**.
+
+- 🔨 **Currently building:** An automated AI video pipeline using **Next.js, TypeScript, Gemini API, and Remotion** that turns topics into structured scripts, synced voiceovers, and rendered MP4s.
+- 🧠 **Focus areas:** End-to-end product engineering, LLM orchestration, programmatic media pipelines, and systems programming.
+- 📫 **Connect:** [Portfolio](https://your-portfolio-link.com) · [LinkedIn](https://linkedin.com/in/your-handle) · [X / Twitter](https://x.com/init_faykey)
 
 ---
 
-### 🧠 About Me
+### 🛠 Core Stack
 
-- 🔭 Currently working with **Synarchy**, a Web-3 service team.
-- 📚 Deepening my smart contract & Solidity knowledge
-- ⚡ I play with CSS for fun — yes, really
-
----
-
-### 🛠 Tech Stack
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" />
-</div>
+**Languages:** TypeScript · JavaScript · Python · C · SQL  
+**Frontend & Media:** React · Next.js · Tailwind CSS · Remotion  
+**Backend & AI:** Node.js · Django · PostgreSQL · Gemini API · Docker · Cloudflare R2 / AWS  
 
 ---
 
-### 📊 GitHub Stats
+### 📌 Featured Work
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=faykey&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faykey&layout=compact&theme=tokyonight&hide_border=true" height="150" />
-</div>
-
----
-
-### 🏆 Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=faykey&theme=dracula&no-frame=true&row=1" />
-</div>
-
----
-
-### 📈 Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=faykey&theme=chartreuse-dark&area=true&hide_border=true" />
-</div>
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **[AI Video Pipeline](https://github.com/faykey/your-remotion-repo)** | 1-click workflow converting topics into structured scripts, voiceovers, and Remotion-rendered videos. | Next.js, TypeScript, Gemini API, Remotion |
+| **[Simple Shell](https://github.com/faykey/simple_shell)** | Custom POSIX-compliant UNIX command-line interpreter built from scratch. | C, Linux Syscalls |
+| **[AirBnB Clone](https://github.com/faykey/AirBnB_clone)** | Full-stack web application with a custom storage engine, REST API, and dynamic frontend. | Python, Flask/Django, MySQL |
